@@ -1,0 +1,52 @@
+.login-link {
+  color: yellow;
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+.login-link:hover {
+  color: orange; /* optional hover effect */
+}
+
+.Signup-link {
+  color: yellow;
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+.Signup-link:hover {
+  color: orange; /* optional hover effect */
+}
+.signup-label {
+  font-weight: bold;
+  color: #000; /* black color */
+}
+
+/* Optional: make input text bold */
+.input-bold {
+  font-weight: bold;
+  color: #000;
+}
+
+.signup-block {
+    transition: border 0.3s ease; /* smooth transition */
+    border: 2px solid transparent; /* default no border */
+}
+
+.signup-block:hover {
+    border: 2px solid white; /* white border on hover */
+}
+
+.login-block {
+    transition: border 0.3s ease; /* smooth transition */
+    border: 2px solid transparent; /* default no border */
+}
+
+.login-block:hover {
+    border: 2px solid white; /* white border on hover */
+}
+
+.login-label {
+  font-weight: bold;
+  color: #000; /* black color */
+}
